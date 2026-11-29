@@ -14613,13 +14613,13 @@
       "hold_vol": 1294223.0,
       "ai_bias": null,
       "entered_at": "2026-11-28T01:30:00+00:00",
-      "last_evaluated_at": "2026-11-29T00:15:00+00:00",
-      "bars_observed": 92,
+      "last_evaluated_at": "2026-11-29T01:15:00+00:00",
+      "bars_observed": 96,
       "mfe_r": 0.12933670078425955,
       "mae_r": 0.8873676281625228,
       "targets_hit": [],
-      "outcome": "ENTERED",
-      "closed_at": null
+      "outcome": "TIMEOUT_ENTERED",
+      "closed_at": "2026-11-29T01:15:00+00:00"
     },
     {
       "id": "2026-11-28T02:48:53.050865+00:00",
@@ -14670,16 +14670,16 @@
       "hold_vol": 1311883.0,
       "ai_bias": "WAIT",
       "entered_at": "2026-11-28T02:45:00+00:00",
-      "last_evaluated_at": "2026-11-29T00:15:00+00:00",
-      "bars_observed": 87,
+      "last_evaluated_at": "2026-11-29T02:30:00+00:00",
+      "bars_observed": 96,
       "mfe_r": 1.1639655660186732,
-      "mae_r": 0.04607363698823798,
+      "mae_r": 0.2869498444004369,
       "targets_hit": [
         1,
         2
       ],
-      "outcome": "ENTERED",
-      "closed_at": null,
+      "outcome": "TIMEOUT_ENTERED",
+      "closed_at": "2026-11-29T02:30:00+00:00",
       "ai_reviewed_at_utc": "2026-11-28T02:49:09.021577+00:00"
     },
     {
@@ -14907,9 +14907,9 @@
       "hold_vol": 1551882.0,
       "ai_bias": "WAIT",
       "entered_at": "2026-11-28T19:00:00+00:00",
-      "last_evaluated_at": "2026-11-29T00:15:00+00:00",
-      "bars_observed": 22,
-      "mfe_r": 1.7149431510557527,
+      "last_evaluated_at": "2026-11-29T03:15:00+00:00",
+      "bars_observed": 34,
+      "mfe_r": 3.0256271431149364,
       "mae_r": 0.3947843349575863,
       "targets_hit": [
         1
@@ -14967,8 +14967,8 @@
       "hold_vol": 1561752.0,
       "ai_bias": null,
       "entered_at": null,
-      "last_evaluated_at": "2026-11-29T00:15:00+00:00",
-      "bars_observed": 7,
+      "last_evaluated_at": "2026-11-29T03:15:00+00:00",
+      "bars_observed": 19,
       "mfe_r": 0.0,
       "mae_r": 0.0,
       "targets_hit": [],
@@ -14977,20 +14977,20 @@
     }
   ],
   "last_seen_signature": null,
-  "updated_at_utc": "2026-11-29T00:31:51.604115+00:00",
+  "updated_at_utc": "2026-11-29T03:42:15.187530+00:00",
   "stats": {
     "total_signals": 257,
     "entered": 221,
-    "resolved": 218,
+    "resolved": 220,
     "stops": 112,
     "tp1_plus": 92,
     "tp2_plus": 57,
     "tp3_plus": 26,
     "ambiguous": 37,
     "expired_no_entry": 35,
-    "timeout_entered": 43,
-    "avg_mfe_r": 2.0697373623982798,
-    "avg_mae_r": 1.0169302027211826,
+    "timeout_entered": 45,
+    "avg_mfe_r": 2.0756680591949275,
+    "avg_mae_r": 1.0180201403112832,
     "by_zone_grade": {
       "NA": {
         "total": 188,
