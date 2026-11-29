@@ -14613,8 +14613,8 @@
       "hold_vol": 1294223.0,
       "ai_bias": null,
       "entered_at": "2026-11-28T01:30:00+00:00",
-      "last_evaluated_at": "2026-11-28T22:30:00+00:00",
-      "bars_observed": 85,
+      "last_evaluated_at": "2026-11-29T00:15:00+00:00",
+      "bars_observed": 92,
       "mfe_r": 0.12933670078425955,
       "mae_r": 0.8873676281625228,
       "targets_hit": [],
@@ -14670,10 +14670,10 @@
       "hold_vol": 1311883.0,
       "ai_bias": "WAIT",
       "entered_at": "2026-11-28T02:45:00+00:00",
-      "last_evaluated_at": "2026-11-28T22:30:00+00:00",
-      "bars_observed": 80,
+      "last_evaluated_at": "2026-11-29T00:15:00+00:00",
+      "bars_observed": 87,
       "mfe_r": 1.1639655660186732,
-      "mae_r": 0.035565614517237595,
+      "mae_r": 0.04607363698823798,
       "targets_hit": [
         1,
         2
@@ -14907,9 +14907,9 @@
       "hold_vol": 1551882.0,
       "ai_bias": "WAIT",
       "entered_at": "2026-11-28T19:00:00+00:00",
-      "last_evaluated_at": "2026-11-28T22:30:00+00:00",
-      "bars_observed": 15,
-      "mfe_r": 1.2222523010286888,
+      "last_evaluated_at": "2026-11-29T00:15:00+00:00",
+      "bars_observed": 22,
+      "mfe_r": 1.7149431510557527,
       "mae_r": 0.3947843349575863,
       "targets_hit": [
         1
@@ -14967,8 +14967,8 @@
       "hold_vol": 1561752.0,
       "ai_bias": null,
       "entered_at": null,
-      "last_evaluated_at": null,
-      "bars_observed": 0,
+      "last_evaluated_at": "2026-11-29T00:15:00+00:00",
+      "bars_observed": 7,
       "mfe_r": 0.0,
       "mae_r": 0.0,
       "targets_hit": [],
@@ -14976,8 +14976,8 @@
       "closed_at": null
     }
   ],
-  "last_seen_signature": "short|26.335479|26.362521|26.568521|(25.969, 25.079, 25.031871)",
-  "updated_at_utc": "2026-11-28T22:56:55.723611+00:00",
+  "last_seen_signature": null,
+  "updated_at_utc": "2026-11-29T00:31:51.604115+00:00",
   "stats": {
     "total_signals": 257,
     "entered": 221,
@@ -14989,8 +14989,8 @@
     "ambiguous": 37,
     "expired_no_entry": 35,
     "timeout_entered": 43,
-    "avg_mfe_r": 2.067507992036166,
-    "avg_mae_r": 1.0168826551081918,
+    "avg_mfe_r": 2.0697373623982798,
+    "avg_mae_r": 1.0169302027211826,
     "by_zone_grade": {
       "NA": {
         "total": 188,
