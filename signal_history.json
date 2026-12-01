@@ -15501,8 +15501,8 @@
       "hold_vol": 867866.0,
       "ai_bias": null,
       "entered_at": null,
-      "last_evaluated_at": null,
-      "bars_observed": 0,
+      "last_evaluated_at": "2026-12-01T05:45:00+00:00",
+      "bars_observed": 14,
       "mfe_r": 0.0,
       "mae_r": 0.0,
       "targets_hit": [],
@@ -15510,8 +15510,8 @@
       "closed_at": null
     }
   ],
-  "last_seen_signature": "long|24.488971|24.535029|23.997214|(25.614, 26.38, 26.571143)",
-  "updated_at_utc": "2026-12-01T02:42:01.694164+00:00",
+  "last_seen_signature": null,
+  "updated_at_utc": "2026-12-01T06:10:59.722297+00:00",
   "stats": {
     "total_signals": 266,
     "entered": 229,
