@@ -15671,31 +15671,31 @@
       "funding_rate": 5e-05,
       "hold_vol": 786255.0,
       "ai_bias": null,
-      "entered_at": null,
-      "last_evaluated_at": null,
-      "bars_observed": 0,
-      "mfe_r": 0.0,
-      "mae_r": 0.0,
+      "entered_at": "2026-12-02T16:15:00+00:00",
+      "last_evaluated_at": "2026-12-02T17:45:00+00:00",
+      "bars_observed": 9,
+      "mfe_r": 1.6048834628190942,
+      "mae_r": 1.1564927857935694,
       "targets_hit": [],
-      "outcome": "OPEN",
-      "closed_at": null
+      "outcome": "STOP",
+      "closed_at": "2026-12-02T18:00:00+00:00"
     }
   ],
-  "last_seen_signature": "long|24.781|24.94|24.63525|(25.346, 25.448, 26.87)",
-  "updated_at_utc": "2026-12-02T16:05:16.409859+00:00",
+  "last_seen_signature": null,
+  "updated_at_utc": "2026-12-03T01:33:44.092957+00:00",
   "stats": {
     "total_signals": 269,
-    "entered": 232,
-    "resolved": 232,
-    "stops": 117,
+    "entered": 233,
+    "resolved": 233,
+    "stops": 118,
     "tp1_plus": 96,
     "tp2_plus": 62,
     "tp3_plus": 31,
     "ambiguous": 38,
     "expired_no_entry": 36,
     "timeout_entered": 46,
-    "avg_mfe_r": 2.038133032684221,
-    "avg_mae_r": 1.0142122812127072,
+    "avg_mfe_r": 2.036273592470207,
+    "avg_mae_r": 1.0148229271551144,
     "by_zone_grade": {
       "NA": {
         "total": 197,
@@ -15711,8 +15711,8 @@
       },
       "B": {
         "total": 24,
-        "entered": 21,
-        "stop": 14,
+        "entered": 22,
+        "stop": 15,
         "tp1_plus": 7
       },
       "A": {
@@ -15737,8 +15737,8 @@
       },
       "ALIGNED": {
         "total": 101,
-        "entered": 87,
-        "stop": 41,
+        "entered": 88,
+        "stop": 42,
         "tp1_plus": 29
       },
       "PARTIAL": {
@@ -15799,8 +15799,8 @@
       },
       "RANGE": {
         "total": 3,
-        "entered": 2,
-        "stop": 2,
+        "entered": 3,
+        "stop": 3,
         "tp1_plus": 1
       }
     },
