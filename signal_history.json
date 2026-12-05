@@ -15916,12 +15916,69 @@
       ],
       "outcome": "STOP",
       "closed_at": "2026-12-04T22:45:00+00:00"
+    },
+    {
+      "id": "2026-12-05T12:09:19.332530+00:00",
+      "signature": "long|22.771986|22.848014|21.702986|(23.5, 23.917014, 25.024029)",
+      "created_at": "2026-12-05T11:45:00+00:00",
+      "generated_at_utc": "2026-12-05T12:09:19.332530+00:00",
+      "status": "CONFIRMED LONG",
+      "direction": "long",
+      "execution_ready": false,
+      "mtf_alignment": "CONFLICT",
+      "regimes": {
+        "4H": "BEARISH_TRANSITION",
+        "1H": "BEARISH_TREND",
+        "15M": "BEARISH_TO_BULLISH_TRANSITION"
+      },
+      "setup_score": 4,
+      "entry_zone": {
+        "lower": 22.771985714285712,
+        "upper": 22.848014285714285,
+        "source": "retest",
+        "grade": null
+      },
+      "entry_mid": 22.81,
+      "stop_loss": 21.702985714285713,
+      "risk": 1.1070142857142855,
+      "targets": [
+        {
+          "name": "TP1",
+          "price": 23.5,
+          "source": "15M BSL",
+          "rr": 0.6232981894671652
+        },
+        {
+          "name": "TP2",
+          "price": 23.917014285714284,
+          "source": "1R",
+          "rr": 1.0
+        },
+        {
+          "name": "TP3",
+          "price": 25.02402857142857,
+          "source": "2R",
+          "rr": 2.0
+        }
+      ],
+      "participation_regime": "PRICE_UP_HOLD_UP",
+      "funding_rate": 0.000327,
+      "hold_vol": 818184.0,
+      "ai_bias": null,
+      "entered_at": null,
+      "last_evaluated_at": null,
+      "bars_observed": 0,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "targets_hit": [],
+      "outcome": "OPEN",
+      "closed_at": null
     }
   ],
-  "last_seen_signature": null,
-  "updated_at_utc": "2026-12-05T08:59:03.879721+00:00",
+  "last_seen_signature": "long|22.771986|22.848014|21.702986|(23.5, 23.917014, 25.024029)",
+  "updated_at_utc": "2026-12-05T12:09:19.336553+00:00",
   "stats": {
-    "total_signals": 273,
+    "total_signals": 274,
     "entered": 237,
     "resolved": 237,
     "stops": 119,
@@ -15935,7 +15992,7 @@
     "avg_mae_r": 1.0123455361562077,
     "by_zone_grade": {
       "NA": {
-        "total": 200,
+        "total": 201,
         "entered": 171,
         "stop": 76,
         "tp1_plus": 74
@@ -15967,7 +16024,7 @@
     },
     "by_mtf_alignment": {
       "CONFLICT": {
-        "total": 94,
+        "total": 95,
         "entered": 83,
         "stop": 48,
         "tp1_plus": 39
@@ -16011,7 +16068,7 @@
         "tp1_plus": 5
       },
       "BEARISH_TO_BULLISH_TRANSITION": {
-        "total": 9,
+        "total": 10,
         "entered": 8,
         "stop": 5,
         "tp1_plus": 4
