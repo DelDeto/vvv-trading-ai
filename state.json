@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-06T16:31:25.033265+00:00",
-  "current_price": 23.362,
+  "generated_at_utc": "2026-12-06T18:42:48.606985+00:00",
+  "current_price": 23.338,
   "status": "DEVELOPING SHORT",
   "mtf_alignment": {
     "label": "PARTIAL",
@@ -15,8 +15,8 @@
     "active": true,
     "execution_ready": false,
     "blockers": [
-      "15M displacement is missing",
-      "First liquidity target is only 0.47R"
+      "15M setup has fewer than 3/4 signals",
+      "15M displacement is missing"
     ],
     "higher_tf_conflict": false,
     "mtf_alignment": {
@@ -29,60 +29,60 @@
       "notes": []
     },
     "entry_zone_grade": null,
-    "first_target_rr": 0.46674075250039826,
+    "first_target_rr": 1.0080743410715942,
     "direction": "short",
-    "setup_state": "developing",
-    "setup_score": 3,
+    "setup_state": "watch",
+    "setup_score": 2,
     "entry_zone": {
-      "lower": 23.502135714285714,
-      "upper": 23.555864285714286,
+      "lower": 23.506864285714286,
+      "upper": 23.551135714285714,
       "source": "retest",
       "zone_grade": null,
       "zone_quality": null
     },
     "entry_mid": 23.529,
-    "stop_loss": 24.383864285714285,
-    "risk": 0.8548642857142852,
+    "stop_loss": 24.379135714285713,
+    "risk": 0.8501357142857131,
     "targets": [
       {
         "name": "TP1",
-        "price": 23.13,
+        "price": 22.672,
         "source": "15M SSL",
-        "rr": 0.46674075250039826
+        "rr": 1.0080743410715942
       },
       {
         "name": "TP2",
-        "price": 20.459,
-        "source": "4H SSL",
-        "rr": 3.5912133087123297
+        "price": 21.475,
+        "source": "1H SSL",
+        "rr": 2.4160848267923623
       },
       {
         "name": "TP3",
-        "price": 20.10954285714286,
-        "source": "4R",
-        "rr": 4.0
+        "price": 20.459,
+        "source": "4H SSL",
+        "rr": 3.6111881296263677
       }
     ],
     "trigger": "WATCH ONLY. Do not treat the zone as an entry until the blockers clear."
   },
   "market_snapshot": {
     "symbol": "VVV_USDT",
-    "last_price": 23.362,
+    "last_price": 23.338,
     "high_24h": 24.603,
-    "low_24h": 22.228,
-    "change_rate_24h": -0.0038,
-    "change_value_24h": -0.091,
-    "hold_vol": 753848.0,
+    "low_24h": 22.672,
+    "change_rate_24h": -0.0049,
+    "change_value_24h": -0.115,
+    "hold_vol": 720056.0,
     "funding_rate": 5e-05,
-    "index_price": 23.348,
-    "fair_price": 23.362,
-    "timestamp": 1796574681892,
-    "hold_vol_change_pct": -8.598781718010398,
+    "index_price": 23.318,
+    "fair_price": 23.335,
+    "timestamp": 1796582566191,
+    "hold_vol_change_pct": -4.482601267098938,
     "participation_context": {
-      "regime": "NEUTRAL_MIXED",
-      "price_change_pct": 0.08568246080027236,
-      "hold_vol_change_pct": -8.598781718010398,
-      "note": "Biến động giá/holdVol chưa đủ rõ để tạo bối cảnh participation.",
+      "regime": "PRICE_DOWN_HOLD_DOWN",
+      "price_change_pct": -0.10273093057100145,
+      "hold_vol_change_pct": -4.482601267098938,
+      "note": "Giá giảm nhưng holdVol giảm; có thể phản ánh đóng vị thế/long liquidation.",
       "signal_weight": "context_only"
     }
   },
@@ -156,8 +156,8 @@
         "time": "2026-12-06T12:00:00+00:00"
       },
       "ssl": {
-        "price": 23.13,
-        "time": "2026-12-06T09:00:00+00:00"
+        "price": 21.475,
+        "time": "2026-12-05T13:00:00+00:00"
       },
       "last_event": {
         "time": "2026-12-05T17:00:00+00:00",
@@ -166,17 +166,17 @@
         "level": 24.067
       },
       "last_sweep": {
-        "index": 416,
-        "time": "2026-12-06T12:00:00+00:00",
-        "type": "BSL",
-        "direction": "bearish",
-        "level": 24.305,
-        "extreme": 24.357
+        "index": 419,
+        "time": "2026-12-06T17:00:00+00:00",
+        "type": "SSL",
+        "direction": "bullish",
+        "level": 23.13,
+        "extreme": 22.672
       },
       "last_displacement": null,
       "last_retest": null,
       "setup": {
-        "direction": "bearish",
+        "direction": "bullish",
         "score": 1,
         "confirmed": false,
         "signals": {
@@ -198,8 +198,8 @@
         "lower": 22.181,
         "upper": 23.126,
         "quality": "HIGH",
-        "grade": "A+",
-        "mitigations": 0
+        "grade": "A",
+        "mitigations": 1
       }
     },
     "15M": {
@@ -210,8 +210,8 @@
         "time": "2026-12-06T14:15:00+00:00"
       },
       "ssl": {
-        "price": 23.13,
-        "time": "2026-12-06T09:45:00+00:00"
+        "price": 22.672,
+        "time": "2026-12-06T17:15:00+00:00"
       },
       "last_event": {
         "time": "2026-12-06T15:45:00+00:00",
@@ -219,36 +219,29 @@
         "kind": "BOS",
         "level": 23.529
       },
-      "last_sweep": {
-        "index": 405,
-        "time": "2026-12-06T12:45:00+00:00",
-        "type": "BSL",
-        "direction": "bearish",
-        "level": 24.09,
-        "extreme": 24.224
-      },
+      "last_sweep": null,
       "last_displacement": null,
       "last_retest": {
-        "index": 419,
+        "index": 411,
         "time": "2026-12-06T16:15:00+00:00",
         "direction": "bearish",
         "structure_kind": "BOS",
         "level": 23.529,
-        "source_index": 417
+        "source_index": 409
       },
       "setup": {
         "direction": "bearish",
-        "score": 3,
+        "score": 2,
         "confirmed": false,
         "signals": {
-          "sweep": true,
+          "sweep": false,
           "displacement": false,
           "structure": true,
           "retest": true
         }
       },
       "last_structure_signal": {
-        "index": 417,
+        "index": 409,
         "time": "2026-12-06T15:45:00+00:00",
         "direction": "bearish",
         "kind": "BOS",
@@ -263,11 +256,11 @@
         "mitigations": 1
       },
       "nearest_demand": {
-        "lower": 23.13,
-        "upper": 23.317,
+        "lower": 22.312,
+        "upper": 22.619,
         "quality": "HIGH",
         "grade": "A+",
-        "mitigations": 1
+        "mitigations": 0
       }
     }
   }
