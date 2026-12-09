@@ -16846,13 +16846,13 @@
       "hold_vol": 658805.0,
       "ai_bias": null,
       "entered_at": "2026-12-08T20:45:00+00:00",
-      "last_evaluated_at": "2026-12-09T01:30:00+00:00",
-      "bars_observed": 23,
+      "last_evaluated_at": "2026-12-09T03:00:00+00:00",
+      "bars_observed": 30,
       "mfe_r": 1.1675807183208986,
-      "mae_r": 0.324728877159696,
+      "mae_r": 1.2022184652179249,
       "targets_hit": [],
-      "outcome": "ENTERED",
-      "closed_at": null
+      "outcome": "STOP",
+      "closed_at": "2026-12-09T03:15:00+00:00"
     },
     {
       "id": "2026-12-09T01:50:04.744694+00:00",
@@ -16903,8 +16903,8 @@
       "hold_vol": 673911.0,
       "ai_bias": null,
       "entered_at": null,
-      "last_evaluated_at": null,
-      "bars_observed": 0,
+      "last_evaluated_at": "2026-12-09T04:30:00+00:00",
+      "bars_observed": 12,
       "mfe_r": 0.0,
       "mae_r": 0.0,
       "targets_hit": [],
@@ -16912,13 +16912,13 @@
       "closed_at": null
     }
   ],
-  "last_seen_signature": "short|22.946|22.974|23.183|(22.652, 22.011, 21.845)",
-  "updated_at_utc": "2026-12-09T01:50:04.752127+00:00",
+  "last_seen_signature": null,
+  "updated_at_utc": "2026-12-09T04:51:01.797142+00:00",
   "stats": {
     "total_signals": 290,
     "entered": 252,
-    "resolved": 251,
-    "stops": 129,
+    "resolved": 252,
+    "stops": 130,
     "tp1_plus": 106,
     "tp2_plus": 66,
     "tp3_plus": 34,
@@ -16926,7 +16926,7 @@
     "expired_no_entry": 37,
     "timeout_entered": 48,
     "avg_mfe_r": 2.099306085486471,
-    "avg_mae_r": 1.0040777297763495,
+    "avg_mae_r": 1.007559831316263,
     "by_zone_grade": {
       "NA": {
         "total": 213,
@@ -16949,7 +16949,7 @@
       "A": {
         "total": 19,
         "entered": 18,
-        "stop": 10,
+        "stop": 11,
         "tp1_plus": 9
       },
       "C": {
@@ -16963,7 +16963,7 @@
       "CONFLICT": {
         "total": 99,
         "entered": 87,
-        "stop": 50,
+        "stop": 51,
         "tp1_plus": 40
       },
       "ALIGNED": {
@@ -17019,7 +17019,7 @@
       "BULLISH_TREND": {
         "total": 65,
         "entered": 57,
-        "stop": 30,
+        "stop": 31,
         "tp1_plus": 19
       },
       "BULLISH_TO_BEARISH_TRANSITION": {
