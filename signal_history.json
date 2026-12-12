@@ -17311,8 +17311,8 @@
       "hold_vol": 922530.0,
       "ai_bias": null,
       "entered_at": null,
-      "last_evaluated_at": "2026-12-12T08:15:00+00:00",
-      "bars_observed": 20,
+      "last_evaluated_at": "2026-12-12T18:30:00+00:00",
+      "bars_observed": 61,
       "mfe_r": 0.0,
       "mae_r": 0.0,
       "targets_hit": [],
@@ -17367,6 +17367,63 @@
       "funding_rate": 5e-05,
       "hold_vol": 926548.0,
       "ai_bias": null,
+      "entered_at": "2026-12-12T08:30:00+00:00",
+      "last_evaluated_at": "2026-12-12T09:15:00+00:00",
+      "bars_observed": 5,
+      "mfe_r": 0.5435308609388128,
+      "mae_r": 1.1132374290616414,
+      "targets_hit": [],
+      "outcome": "STOP",
+      "closed_at": "2026-12-12T09:30:00+00:00"
+    },
+    {
+      "id": "2026-12-12T18:55:37.456679+00:00",
+      "signature": "long|22.284852|22.307148|21.981043|(22.429, 22.605, 27.151)",
+      "created_at": "2026-12-12T18:30:00+00:00",
+      "generated_at_utc": "2026-12-12T18:55:37.456679+00:00",
+      "status": "DEVELOPING LONG",
+      "direction": "long",
+      "execution_ready": false,
+      "mtf_alignment": "CONFLICT",
+      "regimes": {
+        "4H": "BEARISH_TRANSITION",
+        "1H": "BEARISH_TREND",
+        "15M": "BULLISH_TREND"
+      },
+      "setup_score": 3,
+      "entry_zone": {
+        "lower": 22.284852,
+        "upper": 22.307147999999998,
+        "source": "retest",
+        "grade": null
+      },
+      "entry_mid": 22.296,
+      "stop_loss": 21.981042857142857,
+      "risk": 0.3149571428571427,
+      "targets": [
+        {
+          "name": "TP1",
+          "price": 22.429,
+          "source": "15M BSL",
+          "rr": 0.42227967523925897
+        },
+        {
+          "name": "TP2",
+          "price": 22.605,
+          "source": "1H BSL",
+          "rr": 0.9810858620220476
+        },
+        {
+          "name": "TP3",
+          "price": 27.151,
+          "source": "4H BSL",
+          "rr": 15.414795663809143
+        }
+      ],
+      "participation_regime": "NEUTRAL_MIXED",
+      "funding_rate": 5e-05,
+      "hold_vol": 1032486.0,
+      "ai_bias": null,
       "entered_at": null,
       "last_evaluated_at": null,
       "bars_observed": 0,
@@ -17377,26 +17434,26 @@
       "closed_at": null
     }
   ],
-  "last_seen_signature": "short|22.225|22.402|22.638229|(21.991, 21.345, 21.339314)",
-  "updated_at_utc": "2026-12-12T08:34:30.449930+00:00",
+  "last_seen_signature": "long|22.284852|22.307148|21.981043|(22.429, 22.605, 27.151)",
+  "updated_at_utc": "2026-12-12T18:55:37.462699+00:00",
   "stats": {
-    "total_signals": 298,
-    "entered": 258,
-    "resolved": 258,
-    "stops": 133,
+    "total_signals": 299,
+    "entered": 259,
+    "resolved": 259,
+    "stops": 134,
     "tp1_plus": 108,
     "tp2_plus": 68,
     "tp3_plus": 36,
     "ambiguous": 41,
     "expired_no_entry": 38,
     "timeout_entered": 48,
-    "avg_mfe_r": 2.0982801881057567,
-    "avg_mae_r": 0.9990971972430942,
+    "avg_mfe_r": 2.092277294950672,
+    "avg_mae_r": 0.9995378931188414,
     "by_zone_grade": {
       "NA": {
-        "total": 218,
-        "entered": 187,
-        "stop": 86,
+        "total": 219,
+        "entered": 188,
+        "stop": 87,
         "tp1_plus": 81
       },
       "A+": {
@@ -17426,7 +17483,7 @@
     },
     "by_mtf_alignment": {
       "CONFLICT": {
-        "total": 100,
+        "total": 101,
         "entered": 88,
         "stop": 52,
         "tp1_plus": 40
@@ -17439,8 +17496,8 @@
       },
       "PARTIAL": {
         "total": 89,
-        "entered": 74,
-        "stop": 34,
+        "entered": 75,
+        "stop": 35,
         "tp1_plus": 35
       }
     },
@@ -17482,15 +17539,15 @@
         "tp1_plus": 12
       },
       "BULLISH_TREND": {
-        "total": 67,
+        "total": 68,
         "entered": 59,
         "stop": 31,
         "tp1_plus": 21
       },
       "BULLISH_TO_BEARISH_TRANSITION": {
         "total": 17,
-        "entered": 11,
-        "stop": 8,
+        "entered": 12,
+        "stop": 9,
         "tp1_plus": 7
       },
       "RANGE": {
