@@ -18010,8 +18010,8 @@
       "hold_vol": 1232364.0,
       "ai_bias": null,
       "entered_at": "2026-12-16T03:45:00+00:00",
-      "last_evaluated_at": "2026-12-16T18:00:00+00:00",
-      "bars_observed": 58,
+      "last_evaluated_at": "2026-12-16T22:15:00+00:00",
+      "bars_observed": 75,
       "mfe_r": 1.875562147917888,
       "mae_r": 0.5522856737096253,
       "targets_hit": [
@@ -18126,10 +18126,10 @@
       "hold_vol": 843598.0,
       "ai_bias": null,
       "entered_at": "2026-12-16T15:15:00+00:00",
-      "last_evaluated_at": "2026-12-16T18:00:00+00:00",
-      "bars_observed": 12,
+      "last_evaluated_at": "2026-12-16T22:15:00+00:00",
+      "bars_observed": 29,
       "mfe_r": 0.2668671760689329,
-      "mae_r": 0.08421394895138994,
+      "mae_r": 0.7050073158835974,
       "targets_hit": [
         1
       ],
@@ -18185,6 +18185,63 @@
       "hold_vol": 760179.0,
       "ai_bias": null,
       "entered_at": null,
+      "last_evaluated_at": "2026-12-16T22:15:00+00:00",
+      "bars_observed": 17,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "targets_hit": [],
+      "outcome": "OPEN",
+      "closed_at": null
+    },
+    {
+      "id": "2026-12-16T22:41:58.055293+00:00",
+      "signature": "short|24.798|25.187|25.214379|(24.315, 23.479, 20.424)",
+      "created_at": "2026-12-16T22:15:00+00:00",
+      "generated_at_utc": "2026-12-16T22:41:58.055293+00:00",
+      "status": "DEVELOPING SHORT",
+      "direction": "short",
+      "execution_ready": false,
+      "mtf_alignment": "PARTIAL",
+      "regimes": {
+        "4H": "BULLISH_TRANSITION",
+        "1H": "BEARISH_PULLBACK",
+        "15M": "BULLISH_PULLBACK"
+      },
+      "setup_score": 2,
+      "entry_zone": {
+        "lower": 24.798,
+        "upper": 25.187,
+        "source": "supply",
+        "grade": "C"
+      },
+      "entry_mid": 24.9925,
+      "stop_loss": 25.214378571428572,
+      "risk": 0.22187857142857226,
+      "targets": [
+        {
+          "name": "TP1",
+          "price": 24.315,
+          "source": "15M SSL",
+          "rr": 3.053471976306198
+        },
+        {
+          "name": "TP2",
+          "price": 23.479,
+          "source": "1H SSL",
+          "rr": 6.821298651128329
+        },
+        {
+          "name": "TP3",
+          "price": 20.424,
+          "source": "4H SSL",
+          "rr": 20.590091105173283
+        }
+      ],
+      "participation_regime": "PRICE_UP_HOLD_UP",
+      "funding_rate": 5e-05,
+      "hold_vol": 936404.0,
+      "ai_bias": null,
+      "entered_at": null,
       "last_evaluated_at": null,
       "bars_observed": 0,
       "mfe_r": 0.0,
@@ -18194,10 +18251,10 @@
       "closed_at": null
     }
   ],
-  "last_seen_signature": "short|23.540286|23.579714|25.469643|(22.774, 20.424, 19.740714)",
-  "updated_at_utc": "2026-12-16T18:25:59.126754+00:00",
+  "last_seen_signature": "short|24.798|25.187|25.214379|(24.315, 23.479, 20.424)",
+  "updated_at_utc": "2026-12-16T22:41:58.061669+00:00",
   "stats": {
-    "total_signals": 312,
+    "total_signals": 313,
     "entered": 271,
     "resolved": 269,
     "stops": 139,
@@ -18208,7 +18265,7 @@
     "expired_no_entry": 40,
     "timeout_entered": 50,
     "avg_mfe_r": 2.206444426829626,
-    "avg_mae_r": 1.0132187850430923,
+    "avg_mae_r": 1.0155095354745765,
     "by_zone_grade": {
       "NA": {
         "total": 225,
@@ -18235,7 +18292,7 @@
         "tp1_plus": 9
       },
       "C": {
-        "total": 3,
+        "total": 4,
         "entered": 3,
         "stop": 2,
         "tp1_plus": 1
@@ -18255,7 +18312,7 @@
         "tp1_plus": 33
       },
       "PARTIAL": {
-        "total": 95,
+        "total": 96,
         "entered": 80,
         "stop": 37,
         "tp1_plus": 37
@@ -18269,7 +18326,7 @@
         "tp1_plus": 29
       },
       "BULLISH_PULLBACK": {
-        "total": 10,
+        "total": 11,
         "entered": 9,
         "stop": 3,
         "tp1_plus": 7
