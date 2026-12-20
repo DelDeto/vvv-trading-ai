@@ -1,6 +1,6 @@
 {
-  "last_sent_utc": "2026-12-20T22:18:45.907509+00:00",
-  "last_event": "schedule",
-  "message_id": 1821,
-  "last_auto_slot": "2026-12-21T05"
+  "last_sent_utc": "2026-12-20T23:30:10.162857+00:00",
+  "last_event": "watchdog",
+  "message_id": 1825,
+  "last_auto_slot": "2026-12-21T06"
 }
