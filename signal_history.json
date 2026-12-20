@@ -19635,8 +19635,8 @@
       "hold_vol": 977599.0,
       "ai_bias": null,
       "entered_at": null,
-      "last_evaluated_at": "2026-12-20T14:30:00+00:00",
-      "bars_observed": 73,
+      "last_evaluated_at": "2026-12-20T15:30:00+00:00",
+      "bars_observed": 77,
       "mfe_r": 0.0,
       "mae_r": 0.0,
       "targets_hit": [],
@@ -20099,6 +20099,63 @@
       "hold_vol": 1376739.0,
       "ai_bias": null,
       "entered_at": null,
+      "last_evaluated_at": "2026-12-20T15:30:00+00:00",
+      "bars_observed": 4,
+      "mfe_r": 0.0,
+      "mae_r": 0.0,
+      "targets_hit": [],
+      "outcome": "OPEN",
+      "closed_at": null
+    },
+    {
+      "id": "2026-12-20T15:53:31.486252+00:00",
+      "signature": "long|31.77|31.997|30.128679|(33.638321, 35.393143, 37.147964)",
+      "created_at": "2026-12-20T15:30:00+00:00",
+      "generated_at_utc": "2026-12-20T15:53:31.486252+00:00",
+      "status": "DEVELOPING LONG",
+      "direction": "long",
+      "execution_ready": false,
+      "mtf_alignment": "ALIGNED",
+      "regimes": {
+        "4H": "BULLISH_TREND",
+        "1H": "BULLISH_TREND",
+        "15M": "BULLISH_TREND"
+      },
+      "setup_score": 2,
+      "entry_zone": {
+        "lower": 31.77,
+        "upper": 31.997,
+        "source": "bullish FVG",
+        "grade": null
+      },
+      "entry_mid": 31.883499999999998,
+      "stop_loss": 30.128678571428573,
+      "risk": 1.7548214285714252,
+      "targets": [
+        {
+          "name": "TP1",
+          "price": 33.63832142857142,
+          "source": "1R",
+          "rr": 1.0
+        },
+        {
+          "name": "TP2",
+          "price": 35.39314285714285,
+          "source": "2R",
+          "rr": 2.0
+        },
+        {
+          "name": "TP3",
+          "price": 37.147964285714274,
+          "source": "3R",
+          "rr": 3.0
+        }
+      ],
+      "participation_regime": "PRICE_UP_HOLD_UP",
+      "funding_rate": 0.000461,
+      "hold_vol": 1480549.0,
+      "ai_bias": null,
+      "entered_at": null,
       "last_evaluated_at": null,
       "bars_observed": 0,
       "mfe_r": 0.0,
@@ -20108,10 +20165,10 @@
       "closed_at": null
     }
   ],
-  "last_seen_signature": "long|30.005036|30.088964|29.295036|(30.622, 30.798964, 31.550929)",
-  "updated_at_utc": "2026-12-20T14:48:34.119358+00:00",
+  "last_seen_signature": "long|31.77|31.997|30.128679|(33.638321, 35.393143, 37.147964)",
+  "updated_at_utc": "2026-12-20T15:53:31.491763+00:00",
   "stats": {
-    "total_signals": 345,
+    "total_signals": 346,
     "entered": 294,
     "resolved": 294,
     "stops": 150,
@@ -20125,7 +20182,7 @@
     "avg_mae_r": 1.0134702406025018,
     "by_zone_grade": {
       "NA": {
-        "total": 244,
+        "total": 245,
         "entered": 206,
         "stop": 94,
         "tp1_plus": 91
@@ -20163,7 +20220,7 @@
         "tp1_plus": 47
       },
       "ALIGNED": {
-        "total": 126,
+        "total": 127,
         "entered": 106,
         "stop": 49,
         "tp1_plus": 38
@@ -20213,7 +20270,7 @@
         "tp1_plus": 16
       },
       "BULLISH_TREND": {
-        "total": 80,
+        "total": 81,
         "entered": 69,
         "stop": 33,
         "tp1_plus": 26
