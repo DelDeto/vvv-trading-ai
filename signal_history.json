@@ -19635,8 +19635,8 @@
       "hold_vol": 977599.0,
       "ai_bias": null,
       "entered_at": null,
-      "last_evaluated_at": "2026-12-20T02:00:00+00:00",
-      "bars_observed": 23,
+      "last_evaluated_at": "2026-12-20T04:30:00+00:00",
+      "bars_observed": 33,
       "mfe_r": 0.0,
       "mae_r": 0.0,
       "targets_hit": [],
@@ -19862,6 +19862,66 @@
       "funding_rate": 7.8e-05,
       "hold_vol": 948381.0,
       "ai_bias": null,
+      "entered_at": "2026-12-20T03:30:00+00:00",
+      "last_evaluated_at": "2026-12-20T04:30:00+00:00",
+      "bars_observed": 10,
+      "mfe_r": 0.876865363322373,
+      "mae_r": 0.04048850622200933,
+      "targets_hit": [
+        1,
+        2
+      ],
+      "outcome": "ENTERED",
+      "closed_at": null
+    },
+    {
+      "id": "2026-12-20T04:53:58.334998+00:00",
+      "signature": "long|29.127|29.598|28.502379|(29.9, 29.92, 30.622)",
+      "created_at": "2026-12-20T04:30:00+00:00",
+      "generated_at_utc": "2026-12-20T04:53:58.334998+00:00",
+      "status": "DEVELOPING LONG",
+      "direction": "long",
+      "execution_ready": false,
+      "mtf_alignment": "ALIGNED",
+      "regimes": {
+        "4H": "BULLISH_TREND",
+        "1H": "BULLISH_TREND",
+        "15M": "BULLISH_TREND"
+      },
+      "setup_score": 2,
+      "entry_zone": {
+        "lower": 29.127,
+        "upper": 29.598,
+        "source": "demand",
+        "grade": "C"
+      },
+      "entry_mid": 29.362499999999997,
+      "stop_loss": 28.502378571428572,
+      "risk": 0.8601214285714249,
+      "targets": [
+        {
+          "name": "TP1",
+          "price": 29.9,
+          "source": "1H BSL",
+          "rr": 0.6249117649501359
+        },
+        {
+          "name": "TP2",
+          "price": 29.92,
+          "source": "15M BSL",
+          "rr": 0.6481642957389817
+        },
+        {
+          "name": "TP3",
+          "price": 30.622,
+          "source": "4H BSL",
+          "rr": 1.4643281264273411
+        }
+      ],
+      "participation_regime": "PRICE_DOWN_HOLD_UP",
+      "funding_rate": 0.000133,
+      "hold_vol": 1025332.0,
+      "ai_bias": null,
       "entered_at": null,
       "last_evaluated_at": null,
       "bars_observed": 0,
@@ -19872,27 +19932,27 @@
       "closed_at": null
     }
   ],
-  "last_seen_signature": "long|29.126557|29.197443|28.297557|(29.449, 29.9, 30.026443)",
-  "updated_at_utc": "2026-12-20T02:20:18.539970+00:00",
+  "last_seen_signature": "long|29.127|29.598|28.502379|(29.9, 29.92, 30.622)",
+  "updated_at_utc": "2026-12-20T04:53:58.341301+00:00",
   "stats": {
-    "total_signals": 341,
-    "entered": 290,
+    "total_signals": 342,
+    "entered": 291,
     "resolved": 290,
     "stops": 149,
-    "tp1_plus": 123,
-    "tp2_plus": 76,
+    "tp1_plus": 124,
+    "tp2_plus": 77,
     "tp3_plus": 42,
     "ambiguous": 45,
     "expired_no_entry": 49,
     "timeout_entered": 54,
-    "avg_mfe_r": 2.2357537503519427,
-    "avg_mae_r": 1.0230164674733104,
+    "avg_mfe_r": 2.2310840308088857,
+    "avg_mae_r": 1.0196400827267424,
     "by_zone_grade": {
       "NA": {
         "total": 242,
-        "entered": 204,
+        "entered": 205,
         "stop": 94,
-        "tp1_plus": 90
+        "tp1_plus": 91
       },
       "A+": {
         "total": 38,
@@ -19913,7 +19973,7 @@
         "tp1_plus": 11
       },
       "C": {
-        "total": 4,
+        "total": 5,
         "entered": 4,
         "stop": 3,
         "tp1_plus": 1
@@ -19927,10 +19987,10 @@
         "tp1_plus": 47
       },
       "ALIGNED": {
-        "total": 123,
-        "entered": 103,
+        "total": 124,
+        "entered": 104,
         "stop": 49,
-        "tp1_plus": 36
+        "tp1_plus": 37
       },
       "PARTIAL": {
         "total": 101,
@@ -19972,12 +20032,12 @@
       },
       "BULLISH_TRANSITION": {
         "total": 61,
-        "entered": 49,
+        "entered": 50,
         "stop": 30,
-        "tp1_plus": 15
+        "tp1_plus": 16
       },
       "BULLISH_TREND": {
-        "total": 78,
+        "total": 79,
         "entered": 68,
         "stop": 33,
         "tp1_plus": 25
