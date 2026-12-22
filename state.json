@@ -1,12 +1,11 @@
 {
-  "generated_at_utc": "2026-12-21T23:41:24.895585+00:00",
-  "current_price": 29.112,
-  "status": "WAIT",
+  "generated_at_utc": "2026-12-22T01:40:24.851930+00:00",
+  "current_price": 29.3,
+  "status": "DEVELOPING SHORT",
   "mtf_alignment": {
     "label": "PARTIAL",
     "direction": "bearish",
     "supporters": [
-      "1H active setup",
       "1H regime"
     ],
     "conflicts": [
@@ -15,28 +14,79 @@
     "notes": []
   },
   "trade_plan": {
-    "active": false,
-    "status": "WAIT",
-    "reason": "No active 15M setup with at least 2/4 signals."
+    "active": true,
+    "execution_ready": false,
+    "blockers": [
+      "15M displacement is missing",
+      "First liquidity target is only 0.27R"
+    ],
+    "higher_tf_conflict": false,
+    "mtf_alignment": {
+      "label": "PARTIAL",
+      "direction": "bearish",
+      "supporters": [
+        "1H regime"
+      ],
+      "conflicts": [
+        "4H regime"
+      ],
+      "notes": []
+    },
+    "entry_zone_grade": null,
+    "first_target_rr": 0.26922920029603775,
+    "direction": "short",
+    "setup_state": "developing",
+    "setup_score": 3,
+    "entry_zone": {
+      "lower": 29.107278571428573,
+      "upper": 29.14472142857143,
+      "source": "retest",
+      "zone_grade": null,
+      "zone_quality": null
+    },
+    "entry_mid": 29.126,
+    "stop_loss": 30.351721428571427,
+    "risk": 1.2257214285714255,
+    "targets": [
+      {
+        "name": "TP1",
+        "price": 28.796,
+        "source": "15M SSL",
+        "rr": 0.26922920029603775
+      },
+      {
+        "name": "TP2",
+        "price": 28.42,
+        "source": "1H SSL",
+        "rr": 0.5759873194212165
+      },
+      {
+        "name": "TP3",
+        "price": 27.900278571428576,
+        "source": "1R",
+        "rr": 1.0
+      }
+    ],
+    "trigger": "WATCH ONLY. Do not treat the zone as an entry until the blockers clear."
   },
   "market_snapshot": {
     "symbol": "VVV_USDT",
-    "last_price": 29.112,
-    "high_24h": 31.296,
+    "last_price": 29.3,
+    "high_24h": 31.111,
     "low_24h": 28.42,
-    "change_rate_24h": 0.0029,
-    "change_value_24h": 0.087,
-    "hold_vol": 1600185.0,
-    "funding_rate": 5e-05,
-    "index_price": 29.102,
-    "fair_price": 29.112,
-    "timestamp": 1797896483340,
-    "hold_vol_change_pct": 17.04959403116085,
+    "change_rate_24h": 0.0094,
+    "change_value_24h": 0.275,
+    "hold_vol": 1536937.0,
+    "funding_rate": 0.000323,
+    "index_price": 29.287,
+    "fair_price": 29.3,
+    "timestamp": 1797903623356,
+    "hold_vol_change_pct": -3.952542987217103,
     "participation_context": {
-      "regime": "PRICE_DOWN_HOLD_UP",
-      "price_change_pct": -0.43775649794801685,
-      "hold_vol_change_pct": 17.04959403116085,
-      "note": "Giá giảm cùng holdVol tăng; mức tham gia vị thế đang mở rộng theo nhịp giảm.",
+      "regime": "PRICE_UP_HOLD_DOWN",
+      "price_change_pct": 0.6457818081890712,
+      "hold_vol_change_pct": -3.952542987217103,
+      "note": "Giá tăng nhưng holdVol giảm; có thể phản ánh đóng vị thế/short covering.",
       "signal_weight": "context_only"
     }
   },
@@ -49,8 +99,8 @@
         "time": "2026-12-20T12:00:00+00:00"
       },
       "ssl": {
-        "price": 27.675,
-        "time": "2026-12-19T08:00:00+00:00"
+        "price": 28.42,
+        "time": "2026-12-21T12:00:00+00:00"
       },
       "last_event": {
         "time": "2026-12-20T00:00:00+00:00",
@@ -60,7 +110,7 @@
       },
       "last_sweep": null,
       "last_displacement": {
-        "index": 412,
+        "index": 411,
         "time": "2026-12-20T12:00:00+00:00",
         "direction": "bullish",
         "strength": 2.1670173592845905,
@@ -82,7 +132,7 @@
         }
       },
       "last_structure_signal": {
-        "index": 409,
+        "index": 408,
         "time": "2026-12-20T00:00:00+00:00",
         "direction": "bullish",
         "kind": "BOS",
@@ -117,27 +167,20 @@
       },
       "last_sweep": null,
       "last_displacement": null,
-      "last_retest": {
-        "index": 412,
-        "time": "2026-12-21T15:00:00+00:00",
-        "direction": "bearish",
-        "structure_kind": "BOS",
-        "level": 29.848,
-        "source_index": 410
-      },
+      "last_retest": null,
       "setup": {
         "direction": "bearish",
-        "score": 2,
+        "score": 1,
         "confirmed": false,
         "signals": {
           "sweep": false,
           "displacement": false,
           "structure": true,
-          "retest": true
+          "retest": false
         }
       },
       "last_structure_signal": {
-        "index": 410,
+        "index": 408,
         "time": "2026-12-21T13:00:00+00:00",
         "direction": "bearish",
         "kind": "BOS",
@@ -167,8 +210,8 @@
         "time": "2026-12-21T22:30:00+00:00"
       },
       "ssl": {
-        "price": 29.022,
-        "time": "2026-12-21T18:00:00+00:00"
+        "price": 28.796,
+        "time": "2026-12-22T00:45:00+00:00"
       },
       "last_event": {
         "time": "2026-12-21T23:15:00+00:00",
@@ -176,22 +219,36 @@
         "kind": "CHoCH",
         "level": 29.126
       },
-      "last_sweep": null,
+      "last_sweep": {
+        "index": 418,
+        "time": "2026-12-22T01:00:00+00:00",
+        "type": "BSL",
+        "direction": "bearish",
+        "level": 29.202,
+        "extreme": 29.249
+      },
       "last_displacement": null,
-      "last_retest": null,
+      "last_retest": {
+        "index": 412,
+        "time": "2026-12-21T23:30:00+00:00",
+        "direction": "bearish",
+        "structure_kind": "CHoCH",
+        "level": 29.126,
+        "source_index": 411
+      },
       "setup": {
         "direction": "bearish",
-        "score": 1,
+        "score": 3,
         "confirmed": false,
         "signals": {
-          "sweep": false,
+          "sweep": true,
           "displacement": false,
           "structure": true,
-          "retest": false
+          "retest": true
         }
       },
       "last_structure_signal": {
-        "index": 419,
+        "index": 411,
         "time": "2026-12-21T23:15:00+00:00",
         "direction": "bearish",
         "kind": "CHoCH",
