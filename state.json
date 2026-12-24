@@ -1,52 +1,104 @@
 {
-  "generated_at_utc": "2026-12-24T03:41:19.308492+00:00",
-  "current_price": 32.449,
-  "status": "WAIT",
+  "generated_at_utc": "2026-12-24T06:49:07.506367+00:00",
+  "current_price": 32.608,
+  "status": "DEVELOPING LONG",
   "mtf_alignment": {
-    "label": "CONFLICT",
-    "direction": "bearish",
-    "supporters": [],
-    "conflicts": [
+    "label": "ALIGNED",
+    "direction": "bullish",
+    "supporters": [
       "1H active setup",
       "1H regime",
       "4H regime"
     ],
+    "conflicts": [],
     "notes": []
   },
   "trade_plan": {
-    "active": false,
-    "status": "WAIT",
-    "reason": "No active 15M setup with at least 2/4 signals."
+    "active": true,
+    "execution_ready": false,
+    "blockers": [
+      "15M setup has fewer than 3/4 signals",
+      "15M displacement is missing",
+      "First liquidity target is only 0.27R"
+    ],
+    "higher_tf_conflict": false,
+    "mtf_alignment": {
+      "label": "ALIGNED",
+      "direction": "bullish",
+      "supporters": [
+        "1H active setup",
+        "1H regime",
+        "4H regime"
+      ],
+      "conflicts": [],
+      "notes": []
+    },
+    "entry_zone_grade": null,
+    "first_target_rr": 0.26836692719046173,
+    "direction": "long",
+    "setup_state": "watch",
+    "setup_score": 2,
+    "entry_zone": {
+      "lower": 32.49502857142857,
+      "upper": 32.53697142857143,
+      "source": "CHoCH reclaim",
+      "zone_grade": null,
+      "zone_quality": null
+    },
+    "entry_mid": 32.516,
+    "stop_loss": 31.647785714285714,
+    "risk": 0.8682142857142843,
+    "targets": [
+      {
+        "name": "TP1",
+        "price": 32.749,
+        "source": "15M BSL",
+        "rr": 0.26836692719046173
+      },
+      {
+        "name": "TP2",
+        "price": 33.38421428571428,
+        "source": "1R",
+        "rr": 0.9999999999999959
+      },
+      {
+        "name": "TP3",
+        "price": 34.25242857142857,
+        "source": "2R",
+        "rr": 2.0
+      }
+    ],
+    "trigger": "WATCH ONLY. Do not treat the zone as an entry until the blockers clear."
   },
   "market_snapshot": {
     "symbol": "VVV_USDT",
-    "last_price": 32.449,
+    "last_price": 32.608,
     "high_24h": 32.759,
-    "low_24h": 28.493,
-    "change_rate_24h": 0.0918,
-    "change_value_24h": 2.73,
-    "hold_vol": 1717755.0,
-    "funding_rate": 5e-05,
-    "index_price": 32.486,
-    "fair_price": 32.455,
-    "timestamp": 1798083678265,
-    "hold_vol_change_pct": 16.81474605489988,
+    "low_24h": 29.297,
+    "change_rate_24h": 0.0972,
+    "change_value_24h": 2.889,
+    "hold_vol": 1677802.0,
+    "funding_rate": 1.1e-05,
+    "index_price": 32.649,
+    "fair_price": 32.617,
+    "timestamp": 1798094944337,
+    "hold_vol_change_pct": -2.325884657590867,
     "participation_context": {
-      "regime": "PRICE_DOWN_HOLD_UP",
-      "price_change_pct": -0.166138510291364,
-      "hold_vol_change_pct": 16.81474605489988,
-      "note": "Giá giảm cùng holdVol tăng; mức tham gia vị thế đang mở rộng theo nhịp giảm.",
+      "regime": "PRICE_UP_HOLD_DOWN",
+      "price_change_pct": 0.4899996918240899,
+      "hold_vol_change_pct": -2.325884657590867,
+      "note": "Giá tăng nhưng holdVol giảm; có thể phản ánh đóng vị thế/short covering.",
       "signal_weight": "context_only"
     }
   },
   "timeframes": {
     "4H": {
-      "trend": "mixed",
-      "regime": "BULLISH_TRANSITION",
+      "trend": "bullish",
+      "regime": "BULLISH_TREND",
       "bsl": null,
       "ssl": {
-        "price": 28.258,
-        "time": "2026-12-22T16:00:00+00:00"
+        "price": 29.51,
+        "time": "2026-12-23T16:00:00+00:00"
       },
       "last_event": {
         "time": "2026-12-23T20:00:00+00:00",
@@ -55,7 +107,7 @@
         "level": 31.339
       },
       "last_sweep": {
-        "index": 412,
+        "index": 411,
         "time": "2026-12-22T16:00:00+00:00",
         "type": "SSL",
         "direction": "bullish",
@@ -63,7 +115,7 @@
         "extreme": 28.258
       },
       "last_displacement": {
-        "index": 419,
+        "index": 418,
         "time": "2026-12-23T20:00:00+00:00",
         "direction": "bullish",
         "strength": 1.1622960725075517,
@@ -85,7 +137,7 @@
         }
       },
       "last_structure_signal": {
-        "index": 419,
+        "index": 418,
         "time": "2026-12-23T20:00:00+00:00",
         "direction": "bullish",
         "kind": "BOS",
@@ -102,11 +154,11 @@
       }
     },
     "1H": {
-      "trend": "bullish",
-      "regime": "BULLISH_TREND",
+      "trend": "mixed",
+      "regime": "BULLISH_TRANSITION",
       "bsl": {
-        "price": 32.759,
-        "time": "2026-12-23T22:00:00+00:00"
+        "price": 32.749,
+        "time": "2026-12-24T03:00:00+00:00"
       },
       "ssl": {
         "price": 29.51,
@@ -120,7 +172,7 @@
       },
       "last_sweep": null,
       "last_displacement": {
-        "index": 413,
+        "index": 410,
         "time": "2026-12-23T20:00:00+00:00",
         "direction": "bullish",
         "strength": 1.7696515980420393,
@@ -129,27 +181,20 @@
         "high": 32.003,
         "low": 30.905
       },
-      "last_retest": {
-        "index": 411,
-        "time": "2026-12-23T18:00:00+00:00",
-        "direction": "bullish",
-        "structure_kind": "BOS",
-        "level": 30.352,
-        "source_index": 410
-      },
+      "last_retest": null,
       "setup": {
         "direction": "bullish",
-        "score": 3,
+        "score": 2,
         "confirmed": false,
         "signals": {
           "sweep": false,
           "displacement": true,
           "structure": true,
-          "retest": true
+          "retest": false
         }
       },
       "last_structure_signal": {
-        "index": 410,
+        "index": 407,
         "time": "2026-12-23T17:00:00+00:00",
         "direction": "bullish",
         "kind": "BOS",
@@ -166,57 +211,64 @@
       }
     },
     "15M": {
-      "trend": "bullish",
-      "regime": "BULLISH_TREND",
+      "trend": "bearish",
+      "regime": "BEARISH_TO_BULLISH_TRANSITION",
       "bsl": {
-        "price": 32.759,
-        "time": "2026-12-23T22:15:00+00:00"
+        "price": 32.749,
+        "time": "2026-12-24T03:00:00+00:00"
       },
       "ssl": {
-        "price": 32.327,
-        "time": "2026-12-24T02:30:00+00:00"
+        "price": 31.931,
+        "time": "2026-12-24T04:45:00+00:00"
       },
       "last_event": {
-        "time": "2026-12-23T22:00:00+00:00",
+        "time": "2026-12-24T06:30:00+00:00",
         "direction": "bullish",
-        "kind": "BOS",
-        "level": 32.003
+        "kind": "CHoCH",
+        "level": 32.516
       },
       "last_sweep": {
-        "index": 417,
-        "time": "2026-12-24T02:45:00+00:00",
-        "type": "BSL",
-        "direction": "bearish",
-        "level": 32.688,
-        "extreme": 32.7
+        "index": 412,
+        "time": "2026-12-24T04:45:00+00:00",
+        "type": "SSL",
+        "direction": "bullish",
+        "level": 32.118,
+        "extreme": 31.931
       },
       "last_displacement": null,
       "last_retest": null,
       "setup": {
-        "direction": "bearish",
-        "score": 1,
+        "direction": "bullish",
+        "score": 2,
         "confirmed": false,
         "signals": {
           "sweep": true,
           "displacement": false,
-          "structure": false,
+          "structure": true,
           "retest": false
         }
       },
-      "last_structure_signal": null,
+      "last_structure_signal": {
+        "index": 419,
+        "time": "2026-12-24T06:30:00+00:00",
+        "direction": "bullish",
+        "kind": "CHoCH",
+        "level": 32.516,
+        "close": 32.595
+      },
       "nearest_supply": {
         "lower": 32.562,
         "upper": 32.759,
         "quality": "MEDIUM",
         "grade": "B",
-        "mitigations": 2
+        "mitigations": 3
       },
       "nearest_demand": {
         "lower": 31.674,
         "upper": 31.959,
-        "quality": "HIGH",
-        "grade": "A",
-        "mitigations": 1
+        "quality": "MEDIUM",
+        "grade": "B",
+        "mitigations": 2
       }
     }
   }
