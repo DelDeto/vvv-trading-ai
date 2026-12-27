@@ -22137,16 +22137,16 @@
       "hold_vol": 1829340.0,
       "ai_bias": "WAIT",
       "entered_at": "2026-12-26T00:15:00+00:00",
-      "last_evaluated_at": "2026-12-26T22:30:00+00:00",
-      "bars_observed": 93,
+      "last_evaluated_at": "2026-12-26T23:15:00+00:00",
+      "bars_observed": 96,
       "mfe_r": 21.982444028009873,
       "mae_r": 0.0,
       "targets_hit": [
         1,
         2
       ],
-      "outcome": "ENTERED",
-      "closed_at": null,
+      "outcome": "TIMEOUT_ENTERED",
+      "closed_at": "2026-12-26T23:15:00+00:00",
       "ai_reviewed_at_utc": "2026-12-25T23:36:54.435635+00:00"
     },
     {
@@ -22198,16 +22198,16 @@
       "hold_vol": 1875892.0,
       "ai_bias": null,
       "entered_at": "2026-12-26T02:45:00+00:00",
-      "last_evaluated_at": "2026-12-26T22:30:00+00:00",
-      "bars_observed": 83,
+      "last_evaluated_at": "2026-12-27T01:45:00+00:00",
+      "bars_observed": 96,
       "mfe_r": 4.159587027477418,
       "mae_r": 0.5331141924581637,
       "targets_hit": [
         1,
         2
       ],
-      "outcome": "ENTERED",
-      "closed_at": null
+      "outcome": "TIMEOUT_ENTERED",
+      "closed_at": "2026-12-27T01:45:00+00:00"
     },
     {
       "id": "2026-12-26T03:21:26.088689+00:00",
@@ -22315,8 +22315,8 @@
       "hold_vol": 2383315.0,
       "ai_bias": "WAIT",
       "entered_at": "2026-12-26T09:45:00+00:00",
-      "last_evaluated_at": "2026-12-26T22:30:00+00:00",
-      "bars_observed": 57,
+      "last_evaluated_at": "2026-12-27T02:00:00+00:00",
+      "bars_observed": 71,
       "mfe_r": 11.746307558644087,
       "mae_r": 0.0,
       "targets_hit": [
@@ -22435,10 +22435,10 @@
       "hold_vol": 2396944.0,
       "ai_bias": null,
       "entered_at": "2026-12-26T15:30:00+00:00",
-      "last_evaluated_at": "2026-12-26T22:30:00+00:00",
-      "bars_observed": 30,
+      "last_evaluated_at": "2026-12-27T02:00:00+00:00",
+      "bars_observed": 44,
       "mfe_r": 1.1366841027973509,
-      "mae_r": 0.3964066408915176,
+      "mae_r": 0.8835569706618076,
       "targets_hit": [
         1,
         2
@@ -22552,9 +22552,9 @@
       "hold_vol": 2174722.0,
       "ai_bias": null,
       "entered_at": "2026-12-26T19:45:00+00:00",
-      "last_evaluated_at": "2026-12-26T22:30:00+00:00",
-      "bars_observed": 14,
-      "mfe_r": 0.6200358372834858,
+      "last_evaluated_at": "2026-12-27T02:00:00+00:00",
+      "bars_observed": 28,
+      "mfe_r": 1.294335930053755,
       "mae_r": 0.47948251979311113,
       "targets_hit": [
         1
@@ -22611,11 +22611,13 @@
       "hold_vol": 2160928.0,
       "ai_bias": null,
       "entered_at": "2026-12-26T20:15:00+00:00",
-      "last_evaluated_at": "2026-12-26T22:30:00+00:00",
-      "bars_observed": 10,
-      "mfe_r": 1.1283923451356945,
+      "last_evaluated_at": "2026-12-27T02:00:00+00:00",
+      "bars_observed": 24,
+      "mfe_r": 2.0129025805161005,
       "mae_r": 0.3138961125558515,
-      "targets_hit": [],
+      "targets_hit": [
+        1
+      ],
       "outcome": "ENTERED",
       "closed_at": null
     },
@@ -22667,6 +22669,66 @@
       "funding_rate": 5e-05,
       "hold_vol": 2319955.0,
       "ai_bias": "WAIT",
+      "entered_at": "2026-12-26T23:45:00+00:00",
+      "last_evaluated_at": "2026-12-27T02:00:00+00:00",
+      "bars_observed": 14,
+      "mfe_r": 1.1781044300987937,
+      "mae_r": 0.022194883762215404,
+      "targets_hit": [
+        1
+      ],
+      "outcome": "ENTERED",
+      "closed_at": null,
+      "ai_reviewed_at_utc": "2026-12-26T23:00:49.798222+00:00"
+    },
+    {
+      "id": "2026-12-27T02:29:17.797517+00:00",
+      "signature": "short|32.764|32.947|33.236543|(32.491, 32.39, 32.001)",
+      "created_at": "2026-12-27T02:00:00+00:00",
+      "generated_at_utc": "2026-12-27T02:29:17.797517+00:00",
+      "status": "DEVELOPING SHORT",
+      "direction": "short",
+      "execution_ready": false,
+      "mtf_alignment": "PARTIAL",
+      "regimes": {
+        "4H": "BULLISH_TREND",
+        "1H": "BEARISH_TRANSITION",
+        "15M": "BULLISH_PULLBACK"
+      },
+      "setup_score": 3,
+      "entry_zone": {
+        "lower": 32.764,
+        "upper": 32.947,
+        "source": "bearish FVG",
+        "grade": null
+      },
+      "entry_mid": 32.855500000000006,
+      "stop_loss": 33.23654285714285,
+      "risk": 0.3810428571428446,
+      "targets": [
+        {
+          "name": "TP1",
+          "price": 32.491,
+          "source": "1H SSL",
+          "rr": 0.9565853109886894
+        },
+        {
+          "name": "TP2",
+          "price": 32.39,
+          "source": "15M SSL",
+          "rr": 1.2216473587523518
+        },
+        {
+          "name": "TP3",
+          "price": 32.001,
+          "source": "4H SSL",
+          "rr": 2.2425298991490488
+        }
+      ],
+      "participation_regime": "PRICE_DOWN_HOLD_DOWN",
+      "funding_rate": 5e-05,
+      "hold_vol": 2317568.0,
+      "ai_bias": null,
       "entered_at": null,
       "last_evaluated_at": null,
       "bars_observed": 0,
@@ -22674,31 +22736,30 @@
       "mae_r": 0.0,
       "targets_hit": [],
       "outcome": "OPEN",
-      "closed_at": null,
-      "ai_reviewed_at_utc": "2026-12-26T23:00:49.798222+00:00"
+      "closed_at": null
     }
   ],
-  "last_seen_signature": "short|33.16|33.257|33.771693|(32.851, 32.001, 31.518921)",
-  "updated_at_utc": "2026-12-26T22:59:51.394461+00:00",
+  "last_seen_signature": "short|32.764|32.947|33.236543|(32.491, 32.39, 32.001)",
+  "updated_at_utc": "2026-12-27T02:29:17.809318+00:00",
   "stats": {
-    "total_signals": 389,
-    "entered": 334,
-    "resolved": 328,
+    "total_signals": 390,
+    "entered": 335,
+    "resolved": 330,
     "stops": 162,
-    "tp1_plus": 144,
+    "tp1_plus": 146,
     "tp2_plus": 91,
     "tp3_plus": 47,
     "ambiguous": 50,
     "expired_no_entry": 54,
-    "timeout_entered": 69,
-    "avg_mfe_r": 2.332849843540281,
-    "avg_mae_r": 0.9640073305457889,
+    "timeout_entered": 71,
+    "avg_mfe_r": 2.334056007464786,
+    "avg_mae_r": 0.9626501301964955,
     "by_zone_grade": {
       "NA": {
-        "total": 277,
-        "entered": 235,
+        "total": 278,
+        "entered": 236,
         "stop": 102,
-        "tp1_plus": 104
+        "tp1_plus": 105
       },
       "A+": {
         "total": 44,
@@ -22710,7 +22771,7 @@
         "total": 35,
         "entered": 32,
         "stop": 18,
-        "tp1_plus": 12
+        "tp1_plus": 13
       },
       "A": {
         "total": 28,
@@ -22728,9 +22789,9 @@
     "by_mtf_alignment": {
       "CONFLICT": {
         "total": 137,
-        "entered": 120,
+        "entered": 121,
         "stop": 65,
-        "tp1_plus": 57
+        "tp1_plus": 59
       },
       "ALIGNED": {
         "total": 136,
@@ -22739,7 +22800,7 @@
         "tp1_plus": 41
       },
       "PARTIAL": {
-        "total": 116,
+        "total": 117,
         "entered": 100,
         "stop": 45,
         "tp1_plus": 46
@@ -22748,12 +22809,12 @@
     "by_15m_regime": {
       "BEARISH_TRANSITION": {
         "total": 81,
-        "entered": 70,
+        "entered": 71,
         "stop": 29,
-        "tp1_plus": 37
+        "tp1_plus": 39
       },
       "BULLISH_PULLBACK": {
-        "total": 14,
+        "total": 15,
         "entered": 13,
         "stop": 5,
         "tp1_plus": 7
