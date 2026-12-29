@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T22:50:26.535556+00:00",
-  "current_price": 35.945,
+  "generated_at_utc": "2026-12-29T23:29:46.499412+00:00",
+  "current_price": 35.752,
   "status": "WAIT",
   "mtf_alignment": {
     "label": "CONFLICT",
@@ -21,22 +21,22 @@
   },
   "market_snapshot": {
     "symbol": "VVV_USDT",
-    "last_price": 35.945,
+    "last_price": 35.752,
     "high_24h": 38.9,
-    "low_24h": 35.621,
-    "change_rate_24h": -0.03,
-    "change_value_24h": -1.113,
-    "hold_vol": 2554830.0,
+    "low_24h": 35.64,
+    "change_rate_24h": -0.0352,
+    "change_value_24h": -1.306,
+    "hold_vol": 2606670.0,
     "funding_rate": 5e-05,
-    "index_price": 35.94,
-    "fair_price": 35.94,
-    "timestamp": 1798584621230,
-    "hold_vol_change_pct": -6.029241379310345,
+    "index_price": 35.75,
+    "fair_price": 35.752,
+    "timestamp": 1798586984395,
+    "hold_vol_change_pct": 2.029097826469863,
     "participation_context": {
-      "regime": "PRICE_DOWN_HOLD_DOWN",
-      "price_change_pct": -1.4665570175438505,
-      "hold_vol_change_pct": -6.029241379310345,
-      "note": "Giá giảm nhưng holdVol giảm; có thể phản ánh đóng vị thế/long liquidation.",
+      "regime": "PRICE_DOWN_HOLD_UP",
+      "price_change_pct": -0.5369314230073663,
+      "hold_vol_change_pct": 2.029097826469863,
+      "note": "Giá giảm cùng holdVol tăng; mức tham gia vị thế đang mở rộng theo nhịp giảm.",
       "signal_weight": "context_only"
     }
   },
@@ -127,7 +127,7 @@
         "level": 37.722
       },
       "last_sweep": {
-        "index": 411,
+        "index": 410,
         "time": "2026-12-29T13:00:00+00:00",
         "type": "BSL",
         "direction": "bearish",
@@ -148,7 +148,7 @@
         }
       },
       "last_structure_signal": {
-        "index": 413,
+        "index": 412,
         "time": "2026-12-29T15:00:00+00:00",
         "direction": "bearish",
         "kind": "CHoCH",
@@ -171,11 +171,11 @@
       }
     },
     "15M": {
-      "trend": "mixed",
-      "regime": "RANGE",
+      "trend": "bearish",
+      "regime": "BEARISH_TREND",
       "bsl": {
-        "price": 36.555,
-        "time": "2026-12-29T21:00:00+00:00"
+        "price": 36.393,
+        "time": "2026-12-29T22:15:00+00:00"
       },
       "ssl": {
         "price": 35.621,
@@ -188,7 +188,7 @@
         "level": 37.797
       },
       "last_sweep": {
-        "index": 419,
+        "index": 417,
         "time": "2026-12-29T22:30:00+00:00",
         "type": "SSL",
         "direction": "bullish",
