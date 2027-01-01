@@ -23959,6 +23959,63 @@
       "funding_rate": 5e-05,
       "hold_vol": 2051742.0,
       "ai_bias": null,
+      "entered_at": "2027-01-01T09:00:00+00:00",
+      "last_evaluated_at": "2027-01-01T09:15:00+00:00",
+      "bars_observed": 3,
+      "mfe_r": 0.0828672898722324,
+      "mae_r": 0.23621940101508795,
+      "targets_hit": [],
+      "outcome": "ENTERED",
+      "closed_at": null
+    },
+    {
+      "id": "2027-01-01T09:41:15.855456+00:00",
+      "signature": "short|34.936|35.924|36.273214|(35.027, 34.376, 33.93)",
+      "created_at": "2027-01-01T09:15:00+00:00",
+      "generated_at_utc": "2027-01-01T09:41:15.855456+00:00",
+      "status": "DEVELOPING SHORT",
+      "direction": "short",
+      "execution_ready": false,
+      "mtf_alignment": "CONFLICT",
+      "regimes": {
+        "4H": "BEARISH_TRANSITION",
+        "1H": "BULLISH_TRANSITION",
+        "15M": "BEARISH_TRANSITION"
+      },
+      "setup_score": 3,
+      "entry_zone": {
+        "lower": 34.936,
+        "upper": 35.924,
+        "source": "bearish FVG",
+        "grade": null
+      },
+      "entry_mid": 35.43,
+      "stop_loss": 36.27321428571429,
+      "risk": 0.8432142857142892,
+      "targets": [
+        {
+          "name": "TP1",
+          "price": 35.027,
+          "source": "15M SSL",
+          "rr": 0.4779330792037237
+        },
+        {
+          "name": "TP2",
+          "price": 34.376,
+          "source": "1H SSL",
+          "rr": 1.2499788225328223
+        },
+        {
+          "name": "TP3",
+          "price": 33.93,
+          "source": "4H SSL",
+          "rr": 1.7789072426937664
+        }
+      ],
+      "participation_regime": "PRICE_UP_HOLD_UP",
+      "funding_rate": 0.000127,
+      "hold_vol": 2088954.0,
+      "ai_bias": null,
       "entered_at": null,
       "last_evaluated_at": null,
       "bars_observed": 0,
@@ -23969,11 +24026,11 @@
       "closed_at": null
     }
   ],
-  "last_seen_signature": "short|35.204389|35.239611|36.271871|(34.964, 34.376, 33.93)",
-  "updated_at_utc": "2027-01-01T08:56:22.818407+00:00",
+  "last_seen_signature": "short|34.936|35.924|36.273214|(35.027, 34.376, 33.93)",
+  "updated_at_utc": "2027-01-01T09:41:15.861426+00:00",
   "stats": {
-    "total_signals": 411,
-    "entered": 355,
+    "total_signals": 412,
+    "entered": 356,
     "resolved": 355,
     "stops": 176,
     "tp1_plus": 153,
@@ -23982,12 +24039,12 @@
     "ambiguous": 52,
     "expired_no_entry": 55,
     "timeout_entered": 75,
-    "avg_mfe_r": 2.3228050736057106,
-    "avg_mae_r": 0.9736920024419632,
+    "avg_mfe_r": 2.3165131135390435,
+    "avg_mae_r": 0.9716204501907642,
     "by_zone_grade": {
       "NA": {
-        "total": 294,
-        "entered": 251,
+        "total": 295,
+        "entered": 252,
         "stop": 114,
         "tp1_plus": 108
       },
@@ -24018,8 +24075,8 @@
     },
     "by_mtf_alignment": {
       "CONFLICT": {
-        "total": 148,
-        "entered": 131,
+        "total": 149,
+        "entered": 132,
         "stop": 72,
         "tp1_plus": 63
       },
@@ -24038,8 +24095,8 @@
     },
     "by_15m_regime": {
       "BEARISH_TRANSITION": {
-        "total": 90,
-        "entered": 78,
+        "total": 91,
+        "entered": 79,
         "stop": 32,
         "tp1_plus": 44
       },
