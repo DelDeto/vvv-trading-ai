@@ -24132,8 +24132,8 @@
       "hold_vol": 2092366.0,
       "ai_bias": "WAIT",
       "entered_at": null,
-      "last_evaluated_at": "2027-01-02T09:45:00+00:00",
-      "bars_observed": 45,
+      "last_evaluated_at": "2027-01-02T16:30:00+00:00",
+      "bars_observed": 72,
       "mfe_r": 0.0,
       "mae_r": 0.0,
       "targets_hit": [],
@@ -24246,6 +24246,63 @@
       "funding_rate": 5e-05,
       "hold_vol": 2222052.0,
       "ai_bias": null,
+      "entered_at": "2027-01-02T10:30:00+00:00",
+      "last_evaluated_at": "2027-01-02T16:30:00+00:00",
+      "bars_observed": 27,
+      "mfe_r": 0.6442920790758546,
+      "mae_r": 0.9767094416135345,
+      "targets_hit": [],
+      "outcome": "ENTERED",
+      "closed_at": null
+    },
+    {
+      "id": "2027-01-02T16:57:08.790316+00:00",
+      "signature": "long|34.771|35.263|34.631321|(36.042, 36.417, 40.0)",
+      "created_at": "2027-01-02T16:30:00+00:00",
+      "generated_at_utc": "2027-01-02T16:57:08.790316+00:00",
+      "status": "DEVELOPING LONG",
+      "direction": "long",
+      "execution_ready": false,
+      "mtf_alignment": "CONFLICT",
+      "regimes": {
+        "4H": "BULLISH_TRANSITION",
+        "1H": "BEARISH_TREND",
+        "15M": "BULLISH_TRANSITION"
+      },
+      "setup_score": 3,
+      "entry_zone": {
+        "lower": 34.771,
+        "upper": 35.263,
+        "source": "demand",
+        "grade": "C"
+      },
+      "entry_mid": 35.016999999999996,
+      "stop_loss": 34.631321428571425,
+      "risk": 0.38567857142857065,
+      "targets": [
+        {
+          "name": "TP1",
+          "price": 36.042,
+          "source": "15M BSL",
+          "rr": 2.6576534864339494
+        },
+        {
+          "name": "TP2",
+          "price": 36.417,
+          "source": "1H BSL",
+          "rr": 3.6299657375683156
+        },
+        {
+          "name": "TP3",
+          "price": 40.0,
+          "source": "4H BSL",
+          "rr": 12.920085193073469
+        }
+      ],
+      "participation_regime": "PRICE_UP_HOLD_DOWN",
+      "funding_rate": 5e-05,
+      "hold_vol": 2068090.0,
+      "ai_bias": null,
       "entered_at": null,
       "last_evaluated_at": null,
       "bars_observed": 0,
@@ -24256,11 +24313,11 @@
       "closed_at": null
     }
   ],
-  "last_seen_signature": "short|35.335057|35.406943|36.441943|(34.376, 33.93, 33.229114)",
-  "updated_at_utc": "2027-01-02T10:13:21.614135+00:00",
+  "last_seen_signature": "long|34.771|35.263|34.631321|(36.042, 36.417, 40.0)",
+  "updated_at_utc": "2027-01-02T16:57:08.800412+00:00",
   "stats": {
-    "total_signals": 416,
-    "entered": 359,
+    "total_signals": 417,
+    "entered": 360,
     "resolved": 359,
     "stops": 179,
     "tp1_plus": 153,
@@ -24269,12 +24326,12 @@
     "ambiguous": 53,
     "expired_no_entry": 55,
     "timeout_entered": 75,
-    "avg_mfe_r": 2.300838965250893,
-    "avg_mae_r": 0.974135038126451,
+    "avg_mfe_r": 2.296237446122629,
+    "avg_mae_r": 0.9741421892472483,
     "by_zone_grade": {
       "NA": {
         "total": 299,
-        "entered": 255,
+        "entered": 256,
         "stop": 117,
         "tp1_plus": 108
       },
@@ -24297,7 +24354,7 @@
         "tp1_plus": 14
       },
       "C": {
-        "total": 5,
+        "total": 6,
         "entered": 5,
         "stop": 3,
         "tp1_plus": 2
@@ -24305,7 +24362,7 @@
     },
     "by_mtf_alignment": {
       "CONFLICT": {
-        "total": 150,
+        "total": 151,
         "entered": 133,
         "stop": 74,
         "tp1_plus": 63
@@ -24318,7 +24375,7 @@
       },
       "PARTIAL": {
         "total": 120,
-        "entered": 102,
+        "entered": 103,
         "stop": 48,
         "tp1_plus": 46
       }
@@ -24338,7 +24395,7 @@
       },
       "BEARISH_TREND": {
         "total": 90,
-        "entered": 78,
+        "entered": 79,
         "stop": 37,
         "tp1_plus": 30
       },
@@ -24355,7 +24412,7 @@
         "tp1_plus": 4
       },
       "BULLISH_TRANSITION": {
-        "total": 68,
+        "total": 69,
         "entered": 57,
         "stop": 34,
         "tp1_plus": 16
